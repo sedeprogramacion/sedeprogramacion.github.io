@@ -6,300 +6,296 @@
 <title>SedeProgramacion – Software para negocios en Latinoamérica</title>
 <meta name="description" content="Programas de punto de venta, préstamos, restaurantes, farmacias y más. Prueba 7 días gratis. Software listo para hacer crecer tu negocio."/>
 <meta name="keywords" content="software punto de venta, programa de prestamos, software restaurante, software para negocios, SedeProgramacion"/>
-<meta property="og:title" content="SedeProgramacion – Software para negocios"/>
-<meta property="og:description" content="Punto de venta, préstamos, restaurantes y más. Prueba 7 días gratis."/>
-<meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
 <style>
 :root {
-  --bg: #0A0E1A;
-  --bg2: #0F1525;
-  --bg3: #151C30;
-  --border: rgba(255,255,255,0.07);
-  --accent: #00D4FF;
-  --accent2: #7C3AED;
-  --accent3: #10B981;
-  --text: #F0F4FF;
-  --text2: #8892AA;
-  --text3: #4A5568;
-  --card-bg: rgba(255,255,255,0.03);
-  --font-display: 'Syne', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
-  --radius: 16px;
-  --radius-sm: 10px;
+  --white: #ffffff;
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-500: #64748b;
+  --gray-700: #334155;
+  --gray-900: #0f172a;
+  --blue: #2563eb;
+  --blue-light: #eff6ff;
+  --blue-mid: #bfdbfe;
+  --green: #16a34a;
+  --green-light: #f0fdf4;
+  --purple: #7c3aed;
+  --purple-light: #f5f3ff;
+  --orange: #ea580c;
+  --orange-light: #fff7ed;
+  --pink: #db2777;
+  --pink-light: #fdf2f8;
+  --teal: #0d9488;
+  --teal-light: #f0fdfa;
+  --font: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 16px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 24px rgba(0,0,0,0.1);
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  background: var(--bg);
-  color: var(--text);
+  background: var(--white);
+  color: var(--gray-900);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
   overflow-x: hidden;
 }
 
 /* NAV */
 nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  position: sticky; top: 0; z-index: 100;
   display: flex; align-items: center; justify-content: space-between;
-  padding: 0 2rem; height: 64px;
-  background: rgba(10,14,26,0.85);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border);
+  padding: 0 2rem; height: 62px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-200);
 }
 .nav-logo {
   display: flex; align-items: center; gap: 10px;
-  font-family: var(--font-display); font-size: 18px; font-weight: 700;
-  color: var(--text); text-decoration: none;
+  font-family: var(--font); font-size: 17px; font-weight: 700;
+  color: var(--gray-900); text-decoration: none;
 }
 .nav-logo-icon {
   width: 34px; height: 34px; border-radius: 8px;
-  background: linear-gradient(135deg, var(--accent2), var(--accent));
+  background: var(--blue);
   display: flex; align-items: center; justify-content: center;
-  font-size: 18px; color: #fff;
+  color: white; font-size: 18px;
 }
-.nav-links { display: flex; align-items: center; gap: 1.5rem; }
+.nav-links { display: flex; align-items: center; gap: 1.75rem; }
 .nav-links a {
-  color: var(--text2); text-decoration: none; font-size: 14px;
-  transition: color 0.2s;
+  color: var(--gray-500); text-decoration: none; font-size: 14px; font-weight: 500;
+  transition: color 0.15s;
 }
-.nav-links a:hover { color: var(--text); }
+.nav-links a:hover { color: var(--gray-900); }
 .nav-cta {
-  background: var(--accent); color: #000 !important;
-  padding: 8px 18px; border-radius: 8px; font-weight: 500;
-  font-size: 13px !important;
+  background: var(--blue) !important; color: white !important;
+  padding: 8px 18px; border-radius: var(--radius-sm);
+  font-size: 13px !important; font-weight: 600 !important;
 }
+.nav-cta:hover { opacity: 0.9; }
 
 /* HERO */
 .hero {
-  min-height: 100vh;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
+  padding: 5rem 2rem 4rem;
   text-align: center;
-  padding: 120px 2rem 4rem;
+  background: var(--white);
   position: relative;
   overflow: hidden;
 }
-.hero-glow {
-  position: absolute; top: -100px; left: 50%;
-  transform: translateX(-50%);
-  width: 700px; height: 500px;
-  background: radial-gradient(ellipse, rgba(124,58,237,0.25) 0%, rgba(0,212,255,0.1) 50%, transparent 70%);
-  pointer-events: none;
-}
-.hero-grid {
+.hero-bg {
   position: absolute; inset: 0;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, #dbeafe 0%, transparent 70%);
   pointer-events: none;
 }
 .hero-badge {
   display: inline-flex; align-items: center; gap: 6px;
-  background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.2);
-  color: var(--accent); font-size: 13px; padding: 6px 16px;
-  border-radius: 100px; margin-bottom: 2rem;
-  animation: fadeUp 0.6s ease both;
+  background: var(--blue-light); border: 1px solid var(--blue-mid);
+  color: var(--blue); font-size: 13px; font-weight: 500;
+  padding: 6px 14px; border-radius: 100px; margin-bottom: 1.5rem;
 }
 .hero h1 {
-  font-family: var(--font-display);
-  font-size: clamp(36px, 6vw, 72px);
+  font-family: var(--font);
+  font-size: clamp(32px, 5vw, 60px);
   font-weight: 800; line-height: 1.1;
-  letter-spacing: -0.02em;
-  margin-bottom: 1.5rem;
-  animation: fadeUp 0.6s 0.1s ease both;
+  letter-spacing: -0.03em;
+  color: var(--gray-900);
+  margin-bottom: 1.25rem;
+  max-width: 700px; margin-left: auto; margin-right: auto;
 }
-.hero h1 .accent { color: var(--accent); }
-.hero h1 .accent2 { color: #A78BFA; }
+.hero h1 em { font-style: normal; color: var(--blue); }
 .hero p {
-  font-size: 18px; color: var(--text2);
-  max-width: 500px; margin: 0 auto 2.5rem;
-  animation: fadeUp 0.6s 0.2s ease both;
+  font-size: 18px; color: var(--gray-500);
+  max-width: 480px; margin: 0 auto 2.25rem;
+  font-weight: 400;
 }
-.hero-buttons {
+.hero-btns {
   display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
-  animation: fadeUp 0.6s 0.3s ease both;
+  margin-bottom: 3.5rem;
 }
 .btn-primary {
-  background: var(--accent); color: #000;
-  padding: 14px 28px; border-radius: var(--radius-sm);
-  font-weight: 600; font-size: 15px;
+  background: var(--blue); color: white;
+  padding: 13px 26px; border-radius: var(--radius-sm);
+  font-family: var(--font); font-weight: 600; font-size: 15px;
   text-decoration: none; border: none; cursor: pointer;
   display: inline-flex; align-items: center; gap: 8px;
-  transition: opacity 0.2s, transform 0.2s;
+  transition: background 0.15s, transform 0.15s;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.3);
 }
-.btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
-.btn-secondary {
-  background: var(--card-bg); color: var(--text);
-  padding: 14px 28px; border-radius: var(--radius-sm);
-  font-weight: 500; font-size: 15px;
-  text-decoration: none; border: 1px solid var(--border); cursor: pointer;
+.btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
+.btn-outline {
+  background: white; color: var(--gray-700);
+  padding: 13px 26px; border-radius: var(--radius-sm);
+  font-family: var(--font); font-weight: 600; font-size: 15px;
+  text-decoration: none; border: 1.5px solid var(--gray-200); cursor: pointer;
   display: inline-flex; align-items: center; gap: 8px;
-  transition: border-color 0.2s, transform 0.2s;
+  transition: border-color 0.15s, transform 0.15s;
 }
-.btn-secondary:hover { border-color: var(--accent2); transform: translateY(-2px); }
+.btn-outline:hover { border-color: var(--blue); color: var(--blue); transform: translateY(-1px); }
 
+/* STATS */
 .hero-stats {
-  display: flex; gap: 2.5rem; justify-content: center;
-  margin-top: 3.5rem; flex-wrap: wrap;
-  animation: fadeUp 0.6s 0.4s ease both;
+  display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid var(--gray-100);
+  max-width: 700px; margin: 0 auto;
 }
-.hero-stat { text-align: center; }
-.hero-stat .n {
-  font-family: var(--font-display); font-size: 28px; font-weight: 700;
-  color: var(--text);
+.stat .n {
+  font-family: var(--font); font-size: 26px; font-weight: 700;
+  color: var(--gray-900); display: block;
 }
-.hero-stat .l { font-size: 13px; color: var(--text2); margin-top: 2px; }
+.stat .l { font-size: 13px; color: var(--gray-500); }
 
 /* SECTION */
-section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+.section { padding: 4.5rem 2rem; max-width: 1060px; margin: 0 auto; }
 .section-label {
-  font-size: 12px; font-weight: 600; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--accent);
-  margin-bottom: 0.75rem;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--blue); margin-bottom: 0.5rem;
 }
 .section-title {
-  font-family: var(--font-display);
-  font-size: clamp(24px, 4vw, 40px);
+  font-family: var(--font);
+  font-size: clamp(22px, 3.5vw, 36px);
   font-weight: 700; line-height: 1.2;
-  margin-bottom: 1rem;
+  color: var(--gray-900); margin-bottom: 0.75rem;
 }
-.section-sub { color: var(--text2); font-size: 16px; max-width: 500px; }
+.section-sub { color: var(--gray-500); font-size: 16px; max-width: 480px; }
 
-/* PRODUCTS GRID */
-.products-header {
-  display: flex; align-items: flex-end; justify-content: space-between;
-  margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem;
-}
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 16px;
-}
+/* GRID */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+
+/* CARD */
 .card {
-  background: var(--card-bg);
-  border: 1px solid var(--border);
+  background: var(--white);
+  border: 1.5px solid var(--gray-200);
   border-radius: var(--radius);
   padding: 1.75rem;
-  cursor: pointer;
-  transition: border-color 0.2s, transform 0.2s, background 0.2s;
   display: flex; flex-direction: column; gap: 1rem;
   text-decoration: none; color: inherit;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
   position: relative; overflow: hidden;
 }
-.card::before {
-  content: ''; position: absolute;
-  top: 0; left: 0; right: 0; height: 1px;
-  background: linear-gradient(90deg, transparent, var(--card-accent, var(--accent)), transparent);
-  opacity: 0; transition: opacity 0.3s;
+.card:hover {
+  border-color: var(--card-color, var(--blue));
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
 }
-.card:hover { border-color: var(--card-accent, var(--accent)); transform: translateY(-4px); background: rgba(255,255,255,0.05); }
-.card:hover::before { opacity: 1; }
-.card-popular {
-  border-color: var(--accent2) !important;
-  background: rgba(124,58,237,0.06) !important;
-}
-.popular-badge {
+.card-badge {
   position: absolute; top: 14px; right: 14px;
-  background: var(--accent2); color: #fff;
+  background: var(--blue); color: white;
   font-size: 11px; font-weight: 600; padding: 3px 10px;
   border-radius: 100px;
 }
 .card-icon {
-  width: 50px; height: 50px; border-radius: 12px;
+  width: 48px; height: 48px; border-radius: 12px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 26px;
+  font-size: 24px;
 }
 .card h3 {
-  font-family: var(--font-display); font-size: 18px; font-weight: 700;
+  font-family: var(--font); font-size: 17px; font-weight: 700;
+  color: var(--gray-900);
 }
-.card p { color: var(--text2); font-size: 14px; line-height: 1.6; flex: 1; }
-.card-features {
-  display: flex; flex-direction: column; gap: 6px;
-  padding: 1rem; background: rgba(255,255,255,0.03);
-  border-radius: var(--radius-sm);
-}
-.card-feature {
+.card p { color: var(--gray-500); font-size: 14px; line-height: 1.6; flex: 1; }
+.card-features { display: flex; flex-direction: column; gap: 5px; }
+.cf {
   display: flex; align-items: center; gap: 8px;
-  font-size: 13px; color: var(--text2);
+  font-size: 13px; color: var(--gray-700);
 }
-.card-feature i { font-size: 16px; color: var(--accent3); }
+.cf i { color: var(--green); font-size: 15px; }
 .card-footer {
   display: flex; align-items: center; justify-content: space-between;
-  padding-top: 1rem; border-top: 1px solid var(--border);
+  padding-top: 1rem; border-top: 1px solid var(--gray-100);
+  margin-top: auto;
 }
-.card-price { font-family: var(--font-display); font-size: 20px; font-weight: 700; }
-.card-price span { font-size: 13px; font-weight: 400; color: var(--text2); }
+.price { font-family: var(--font); font-size: 20px; font-weight: 700; color: var(--gray-900); }
+.price span { font-size: 13px; font-weight: 400; color: var(--gray-500); }
 .card-link {
-  display: inline-flex; align-items: center; gap: 6px;
-  font-size: 13px; color: var(--accent); font-weight: 500;
-  transition: gap 0.2s;
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13px; font-weight: 600; color: var(--blue);
+  transition: gap 0.15s;
 }
-.card:hover .card-link { gap: 10px; }
+.card:hover .card-link { gap: 9px; }
 
-/* WHY */
-.why-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 16px; margin-top: 2.5rem;
+/* HIGHLIGHT CARD */
+.card-hl { border-color: var(--blue); background: #f8fbff; }
+
+/* TRUST */
+.trust-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px; margin-top: 2.5rem;
 }
-.why-card {
-  background: var(--card-bg); border: 1px solid var(--border);
+.trust-card {
+  background: var(--gray-50); border: 1px solid var(--gray-200);
   border-radius: var(--radius); padding: 1.5rem;
 }
-.why-card i { font-size: 28px; margin-bottom: 1rem; display: block; }
-.why-card h4 { font-family: var(--font-display); font-weight: 600; margin-bottom: 0.5rem; }
-.why-card p { font-size: 14px; color: var(--text2); }
+.trust-card i { font-size: 28px; margin-bottom: 0.75rem; display: block; }
+.trust-card h4 { font-family: var(--font); font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+.trust-card p { font-size: 13px; color: var(--gray-500); }
 
-/* CTA BANNER */
-.cta-banner {
-  background: linear-gradient(135deg, rgba(124,58,237,0.3), rgba(0,212,255,0.15));
-  border: 1px solid rgba(124,58,237,0.3);
-  border-radius: 24px;
-  padding: 3.5rem 2rem;
+/* CTA SECTION */
+.cta-section {
+  background: var(--gray-900);
+  padding: 4rem 2rem;
   text-align: center;
-  margin: 0 2rem 4rem;
-  max-width: 1100px;
-  margin-left: auto; margin-right: auto;
+  margin: 0;
 }
-.cta-banner h2 {
-  font-family: var(--font-display);
-  font-size: clamp(24px, 4vw, 40px); font-weight: 700;
-  margin-bottom: 1rem;
+.cta-section h2 {
+  font-family: var(--font); font-size: clamp(24px, 3.5vw, 38px);
+  font-weight: 700; color: white; margin-bottom: 1rem;
 }
-.cta-banner p { color: var(--text2); margin-bottom: 2rem; font-size: 16px; }
+.cta-section p { color: #94a3b8; font-size: 16px; margin-bottom: 2rem; }
+.btn-white {
+  background: white; color: var(--gray-900);
+  padding: 13px 26px; border-radius: var(--radius-sm);
+  font-family: var(--font); font-weight: 700; font-size: 15px;
+  text-decoration: none; border: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: opacity 0.15s;
+}
+.btn-white:hover { opacity: 0.9; }
+.btn-wa {
+  background: #25d366; color: white;
+  padding: 13px 26px; border-radius: var(--radius-sm);
+  font-family: var(--font); font-weight: 700; font-size: 15px;
+  text-decoration: none; border: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: opacity 0.15s;
+}
+.btn-wa:hover { opacity: 0.9; }
+.cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
 /* FOOTER */
 footer {
-  border-top: 1px solid var(--border);
-  padding: 2rem;
+  padding: 1.75rem 2rem;
+  border-top: 1px solid var(--gray-200);
   display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 1rem;
-  max-width: 1100px; margin: 0 auto;
+  flex-wrap: wrap; gap: 1rem; max-width: 1060px; margin: 0 auto;
 }
-footer .copy { font-size: 13px; color: var(--text3); }
+footer .copy { font-size: 13px; color: var(--gray-500); }
 .footer-links { display: flex; gap: 1.5rem; }
-.footer-links a { color: var(--text2); text-decoration: none; font-size: 13px; transition: color 0.2s; }
-.footer-links a:hover { color: var(--accent); }
+.footer-links a { color: var(--gray-500); text-decoration: none; font-size: 13px; transition: color 0.15s; }
+.footer-links a:hover { color: var(--blue); }
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.fade-in {
-  opacity: 0; transform: translateY(24px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
-}
+/* DIVIDER */
+.divider { height: 1px; background: var(--gray-100); max-width: 1060px; margin: 0 auto; }
+
+/* ANIMATIONS */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
 .fade-in.visible { opacity: 1; transform: translateY(0); }
 
 @media (max-width: 640px) {
   .nav-links { display: none; }
   .grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; text-align: center; }
+  .hero-stats { gap: 1.5rem; }
 }
 </style>
 </head>
@@ -315,128 +311,129 @@ footer .copy { font-size: 13px; color: var(--text3); }
     <a href="#programas">Programas</a>
     <a href="#por-que">¿Por qué nosotros?</a>
     <a href="https://sedeprogramacion.blogspot.com/" target="_blank">Blog</a>
-    <a href="https://wa.me/18091234567" target="_blank" class="nav-cta">Contactar</a>
+    <a href="https://wa.me/18091234567" target="_blank" class="nav-cta">WhatsApp</a>
   </div>
 </nav>
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-grid"></div>
-  <div class="hero-glow"></div>
+  <div class="hero-bg"></div>
   <div class="hero-badge"><i class="ti ti-bolt"></i> Software para negocios en Latinoamérica</div>
-  <h1>Haz crecer tu negocio<br>con el <span class="accent">software</span> <span class="accent2">correcto</span></h1>
-  <p>Punto de venta, préstamos, restaurantes y más. Prueba 7 días gratis, sin tarjeta de crédito.</p>
-  <div class="hero-buttons">
+  <h1>El software que tu negocio<br>estaba <em>esperando</em></h1>
+  <p>Punto de venta, préstamos, restaurantes y más. Empieza en minutos, sin complicaciones.</p>
+  <div class="hero-btns">
     <a class="btn-primary" href="#programas"><i class="ti ti-apps"></i> Ver programas</a>
-    <a class="btn-secondary" href="https://wa.me/18091234567" target="_blank"><i class="ti ti-brand-whatsapp"></i> Hablar por WhatsApp</a>
+    <a class="btn-outline" href="https://wa.me/18091234567" target="_blank"><i class="ti ti-brand-whatsapp"></i> Hablar por WhatsApp</a>
   </div>
   <div class="hero-stats">
-    <div class="hero-stat"><div class="n">500+</div><div class="l">Clientes activos</div></div>
-    <div class="hero-stat"><div class="n">8</div><div class="l">Programas disponibles</div></div>
-    <div class="hero-stat"><div class="n">7 días</div><div class="l">Prueba gratis</div></div>
-    <div class="hero-stat"><div class="n">24/7</div><div class="l">Soporte técnico</div></div>
+    <div class="stat"><span class="n">500+</span><span class="l">Clientes activos</span></div>
+    <div class="stat"><span class="n">8</span><span class="l">Programas disponibles</span></div>
+    <div class="stat"><span class="n">7 días</span><span class="l">Prueba gratis</span></div>
+    <div class="stat"><span class="n">24/7</span><span class="l">Soporte técnico</span></div>
   </div>
 </div>
 
+<div class="divider"></div>
+
 <!-- PRODUCTS -->
-<section id="programas">
-  <div class="products-header">
+<section class="section" id="programas">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
     <div>
       <div class="section-label">Nuestros programas</div>
-      <h2 class="section-title">Todo lo que necesita<br>tu negocio</h2>
+      <h2 class="section-title">Todo lo que tu negocio necesita</h2>
+      <p class="section-sub">Cada programa incluye soporte, actualizaciones y 7 días de prueba gratis.</p>
     </div>
-    <p class="section-sub">Cada programa incluye soporte, actualizaciones y 7 días de prueba gratis.</p>
   </div>
 
   <div class="grid">
 
-    <a class="card card-popular fade-in" href="prestamos.html" style="--card-accent:#A78BFA;">
-      <span class="popular-badge">⭐ Más popular</span>
-      <div class="card-icon" style="background:rgba(124,58,237,0.15);"><i class="ti ti-cash" style="color:#A78BFA;"></i></div>
+    <a class="card card-hl fade-in" href="prestamos.html" style="--card-color:#2563eb;">
+      <span class="card-badge">⭐ Más popular</span>
+      <div class="card-icon" style="background:var(--blue-light);"><i class="ti ti-cash" style="color:var(--blue);"></i></div>
       <h3>Sistema de Préstamos</h3>
-      <p>Control completo de clientes, cuotas, intereses y cobranza. Ideal para prestamistas y cooperativas.</p>
+      <p>Control completo de clientes, cuotas, intereses y cobranza. 5 tipos de amortización.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Control de clientes y cuotas</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Cálculo automático de intereses</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Reportes y estados de cuenta</div>
+        <div class="cf"><i class="ti ti-check"></i> Amortización francesa, alemana y más</div>
+        <div class="cf"><i class="ti ti-check"></i> Cálculo automático de intereses</div>
+        <div class="cf"><i class="ti ti-check"></i> Contratos e informes imprimibles</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$20 <span>/mes</span></div>
+        <div class="price">$20 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
 
-    <a class="card fade-in" href="punto-de-venta.html" style="--card-accent:#00D4FF;">
-      <div class="card-icon" style="background:rgba(0,212,255,0.1);"><i class="ti ti-device-desktop" style="color:#00D4FF;"></i></div>
+    <a class="card fade-in" href="punto-de-venta.html" style="--card-color:#0d9488;">
+      <div class="card-icon" style="background:var(--teal-light);"><i class="ti ti-device-desktop" style="color:var(--teal);"></i></div>
       <h3>Punto de Venta (POS)</h3>
-      <p>Ventas, caja, inventario y reportes en tiempo real. Perfecto para tiendas, colmados y farmacias.</p>
+      <p>Ventas, caja, inventario y reportes en tiempo real. Para tiendas, colmados y farmacias.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Facturación rápida con códigos</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Control de inventario integrado</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Cierre de caja diario</div>
+        <div class="cf"><i class="ti ti-check"></i> Facturación rápida con códigos de barras</div>
+        <div class="cf"><i class="ti ti-check"></i> Control de inventario integrado</div>
+        <div class="cf"><i class="ti ti-check"></i> Cierre de caja diario</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$15 <span>/mes</span></div>
+        <div class="price">$15 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
 
-    <a class="card fade-in" href="restaurante.html" style="--card-accent:#F59E0B;">
-      <div class="card-icon" style="background:rgba(245,158,11,0.1);"><i class="ti ti-tools-kitchen-2" style="color:#F59E0B;"></i></div>
+    <a class="card fade-in" href="restaurante.html" style="--card-color:#ea580c;">
+      <div class="card-icon" style="background:var(--orange-light);"><i class="ti ti-tools-kitchen-2" style="color:var(--orange);"></i></div>
       <h3>Restaurante / Bar</h3>
-      <p>Mesas, órdenes, cocina, delivery y facturación todo en uno. Para restaurantes, bares y cafeterías.</p>
+      <p>Mesas, órdenes, cocina, delivery y facturación todo en uno.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Gestión de mesas en tiempo real</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Órdenes a cocina automáticas</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Módulo de delivery</div>
+        <div class="cf"><i class="ti ti-check"></i> Gestión de mesas en tiempo real</div>
+        <div class="cf"><i class="ti ti-check"></i> Órdenes directas a cocina</div>
+        <div class="cf"><i class="ti ti-check"></i> Módulo de delivery</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$20 <span>/mes</span></div>
+        <div class="price">$20 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
 
-    <a class="card fade-in" href="inventario.html" style="--card-accent:#10B981;">
-      <div class="card-icon" style="background:rgba(16,185,129,0.1);"><i class="ti ti-package" style="color:#10B981;"></i></div>
+    <a class="card fade-in" href="inventario.html" style="--card-color:#16a34a;">
+      <div class="card-icon" style="background:var(--green-light);"><i class="ti ti-package" style="color:var(--green);"></i></div>
       <h3>Control de Inventario</h3>
-      <p>Entradas, salidas, alertas de stock bajo y reportes por producto. Ideal para almacenes y depósitos.</p>
+      <p>Entradas, salidas, alertas de stock bajo y reportes por producto.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Alertas de stock mínimo</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Historial de movimientos</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Reportes por categoría</div>
+        <div class="cf"><i class="ti ti-check"></i> Alertas de stock mínimo</div>
+        <div class="cf"><i class="ti ti-check"></i> Historial de movimientos</div>
+        <div class="cf"><i class="ti ti-check"></i> Reportes por categoría</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$12 <span>/mes</span></div>
+        <div class="price">$12 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
 
-    <a class="card fade-in" href="barberia.html" style="--card-accent:#EC4899;">
-      <div class="card-icon" style="background:rgba(236,72,153,0.1);"><i class="ti ti-scissors" style="color:#EC4899;"></i></div>
-      <h3>Barbería / Salón de Belleza</h3>
-      <p>Citas, servicios, clientes frecuentes y caja diaria. Para barberías, salones y spa.</p>
+    <a class="card fade-in" href="barberia.html" style="--card-color:#db2777;">
+      <div class="card-icon" style="background:var(--pink-light);"><i class="ti ti-scissors" style="color:var(--pink);"></i></div>
+      <h3>Barbería / Salón</h3>
+      <p>Citas, servicios, clientes frecuentes y caja diaria. Para barberías y salones.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Agenda de citas digital</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Historial de clientes</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Control de comisiones</div>
+        <div class="cf"><i class="ti ti-check"></i> Agenda de citas digital</div>
+        <div class="cf"><i class="ti ti-check"></i> Historial de clientes</div>
+        <div class="cf"><i class="ti ti-check"></i> Control de comisiones</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$10 <span>/mes</span></div>
+        <div class="price">$10 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
 
-    <a class="card fade-in" href="farmacia.html" style="--card-accent:#34D399;">
-      <div class="card-icon" style="background:rgba(52,211,153,0.1);"><i class="ti ti-pill" style="color:#34D399;"></i></div>
+    <a class="card fade-in" href="farmacia.html" style="--card-color:#7c3aed;">
+      <div class="card-icon" style="background:var(--purple-light);"><i class="ti ti-pill" style="color:var(--purple);"></i></div>
       <h3>Farmacia</h3>
-      <p>Medicamentos, vencimientos, ventas y control de recetas. Diseñado específicamente para farmacias.</p>
+      <p>Medicamentos, vencimientos, ventas y control de recetas. Diseñado para farmacias.</p>
       <div class="card-features">
-        <div class="card-feature"><i class="ti ti-check"></i> Control de vencimientos</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Registro de recetas</div>
-        <div class="card-feature"><i class="ti ti-check"></i> Facturación rápida</div>
+        <div class="cf"><i class="ti ti-check"></i> Alertas de vencimientos</div>
+        <div class="cf"><i class="ti ti-check"></i> Registro de recetas</div>
+        <div class="cf"><i class="ti ti-check"></i> Facturación rápida</div>
       </div>
       <div class="card-footer">
-        <div class="card-price">$20 <span>/mes</span></div>
+        <div class="price">$20 <span>/mes</span></div>
         <span class="card-link">Ver más <i class="ti ti-arrow-right"></i></span>
       </div>
     </a>
@@ -444,41 +441,43 @@ footer .copy { font-size: 13px; color: var(--text3); }
   </div>
 </section>
 
+<div class="divider"></div>
+
 <!-- WHY -->
-<section id="por-que">
+<section class="section" id="por-que">
   <div class="section-label">¿Por qué elegirnos?</div>
   <h2 class="section-title">Simple, rápido y confiable</h2>
-  <div class="why-grid">
-    <div class="why-card fade-in">
-      <i class="ti ti-rocket" style="color:#00D4FF;"></i>
+  <div class="trust-grid">
+    <div class="trust-card fade-in">
+      <i class="ti ti-rocket" style="color:var(--blue);"></i>
       <h4>Listo en minutos</h4>
       <p>Instala y empieza a usar el mismo día. Sin configuraciones complicadas.</p>
     </div>
-    <div class="why-card fade-in">
-      <i class="ti ti-headset" style="color:#A78BFA;"></i>
+    <div class="trust-card fade-in">
+      <i class="ti ti-headset" style="color:var(--purple);"></i>
       <h4>Soporte 24/7</h4>
       <p>Estamos disponibles por WhatsApp para resolver cualquier duda.</p>
     </div>
-    <div class="why-card fade-in">
-      <i class="ti ti-refresh" style="color:#10B981;"></i>
+    <div class="trust-card fade-in">
+      <i class="ti ti-refresh" style="color:var(--green);"></i>
       <h4>Actualizaciones gratis</h4>
       <p>Tu software siempre actualizado sin costo adicional.</p>
     </div>
-    <div class="why-card fade-in">
-      <i class="ti ti-shield-check" style="color:#F59E0B;"></i>
+    <div class="trust-card fade-in">
+      <i class="ti ti-shield-check" style="color:var(--orange);"></i>
       <h4>7 días de prueba</h4>
       <p>Prueba sin compromiso. Si no te convence, no pagas nada.</p>
     </div>
   </div>
 </section>
 
-<!-- CTA BANNER -->
-<div class="cta-banner fade-in">
+<!-- CTA -->
+<div class="cta-section">
   <h2>¿Listo para hacer crecer tu negocio?</h2>
   <p>Únete a cientos de negocios en Latinoamérica que ya usan nuestros programas.</p>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-    <a class="btn-primary" href="#programas"><i class="ti ti-apps"></i> Ver programas</a>
-    <a class="btn-secondary" href="https://wa.me/18091234567" target="_blank"><i class="ti ti-brand-whatsapp"></i> Escribir por WhatsApp</a>
+  <div class="cta-btns">
+    <a class="btn-white" href="#programas"><i class="ti ti-apps"></i> Ver programas</a>
+    <a class="btn-wa" href="https://wa.me/18091234567" target="_blank"><i class="ti ti-brand-whatsapp"></i> Escribir por WhatsApp</a>
   </div>
 </div>
 
@@ -495,11 +494,9 @@ footer .copy { font-size: 13px; color: var(--text3); }
 <script>
 const observer = new IntersectionObserver(entries => {
   entries.forEach((e, i) => {
-    if (e.isIntersecting) {
-      setTimeout(() => e.target.classList.add('visible'), i * 80);
-    }
+    if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 70);
   });
-}, { threshold: 0.1 });
+}, { threshold: 0.08 });
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 </script>
 </body>
